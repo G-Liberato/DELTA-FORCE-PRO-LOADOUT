@@ -37,9 +37,14 @@ const Navbar = () => {
               <a href="#solucao" className="text-gray-300 hover:text-tactical-green px-3 py-2 text-sm font-medium transition-colors">Solução</a>
               <a href="#conteudo" className="text-gray-300 hover:text-tactical-green px-3 py-2 text-sm font-medium transition-colors">O que recebe</a>
               <a href="#faq" className="text-gray-300 hover:text-tactical-green px-3 py-2 text-sm font-medium transition-colors">FAQ</a>
-              <button className="bg-tactical-green text-black px-4 py-2 rounded-sm font-bold text-sm uppercase tracking-wider hover:bg-white transition-all transform hover:scale-105">
+              <a 
+                href="https://pay.cakto.com.br/rr4k8jd_799441" 
+                target="_blank" 
+                rel="noopener noreferrer" 
+                className="bg-tactical-green text-black px-4 py-2 rounded-sm font-bold text-sm uppercase tracking-wider hover:bg-white transition-all transform hover:scale-105 inline-block"
+              >
                 Comprar Agora
-              </button>
+              </a>
             </div>
           </div>
 
@@ -64,9 +69,14 @@ const Navbar = () => {
               <a href="#solucao" onClick={() => setIsOpen(false)} className="text-gray-300 block px-3 py-2 text-base font-medium">Solução</a>
               <a href="#conteudo" onClick={() => setIsOpen(false)} className="text-gray-300 block px-3 py-2 text-base font-medium">O que recebe</a>
               <a href="#faq" onClick={() => setIsOpen(false)} className="text-gray-300 block px-3 py-2 text-base font-medium">FAQ</a>
-              <button className="w-full bg-tactical-green text-black px-4 py-3 rounded-sm font-bold text-base uppercase tracking-wider mt-4">
+              <a 
+                href="https://pay.cakto.com.br/rr4k8jd_799441" 
+                target="_blank" 
+                rel="noopener noreferrer" 
+                className="w-full bg-tactical-green text-black px-4 py-3 rounded-sm font-bold text-base uppercase tracking-wider mt-4 inline-block text-center"
+              >
                 Comprar Agora
-              </button>
+              </a>
             </div>
           </motion.div>
         )}
@@ -111,10 +121,15 @@ const Hero = () => {
             </p>
             
             <div className="flex flex-col sm:flex-row gap-4 mb-8">
-              <button className="bg-tactical-green text-black px-8 py-4 rounded-sm font-black text-lg uppercase tracking-tighter hover:bg-white transition-all transform hover:scale-105 flex items-center justify-center gap-2 group">
+              <a 
+                href="https://pay.cakto.com.br/rr4k8jd_799441" 
+                target="_blank" 
+                rel="noopener noreferrer" 
+                className="bg-tactical-green text-black px-8 py-4 rounded-sm font-black text-lg uppercase tracking-tighter hover:bg-white transition-all transform hover:scale-105 flex items-center justify-center gap-2 group"
+              >
                 Desbloquear Loadouts Pro
                 <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
-              </button>
+              </a>
             </div>
 
             <div className="flex flex-col sm:flex-row items-center gap-4 text-sm text-gray-500">
@@ -237,9 +252,14 @@ const Solution = () => {
               ))}
             </ul>
 
-            <button className="bg-tactical-green text-black px-8 py-4 rounded-sm font-black text-lg uppercase tracking-tighter hover:bg-white transition-all transform hover:scale-105">
+            <a 
+              href="https://pay.cakto.com.br/rr4k8jd_799441" 
+              target="_blank" 
+              rel="noopener noreferrer" 
+              className="bg-tactical-green text-black px-8 py-4 rounded-sm font-black text-lg uppercase tracking-tighter hover:bg-white transition-all transform hover:scale-105 inline-block"
+            >
               Quero o META Agora
-            </button>
+            </a>
           </div>
 
           <div className="order-1 lg:order-2 relative">
@@ -393,9 +413,14 @@ const CTASection = () => {
             Não seja apenas mais um no servidor. Seja o jogador que todos temem encontrar.
           </p>
           <div className="flex flex-col items-center gap-6">
-            <button className="bg-tactical-green text-black px-12 py-6 rounded-sm font-black text-2xl uppercase tracking-tighter hover:bg-white transition-all transform hover:scale-105 shadow-2xl shadow-tactical-green/20">
+            <a 
+              href="https://pay.cakto.com.br/rr4k8jd_799441" 
+              target="_blank" 
+              rel="noopener noreferrer" 
+              className="bg-tactical-green text-black px-12 py-6 rounded-sm font-black text-2xl uppercase tracking-tighter hover:bg-white transition-all transform hover:scale-105 shadow-2xl shadow-tactical-green/20 inline-block"
+            >
               Quero Acesso Imediato
-            </button>
+            </a>
             <div className="flex items-center gap-2 text-tactical-green font-mono text-xs">
               <Shield className="w-4 h-4" />
               PAGAMENTO 100% SEGURO & ACESSO INSTANTÂNEO
